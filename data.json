@@ -1,0 +1,22 @@
+[
+    {
+        "name" : "sara",
+        "age" : 18,
+        "id" : 12345
+    },
+    {
+        "name" : "maria" ,
+        "age" : 25 ,
+        "id" : 17845
+    },
+    {
+        "name" :"kainat",
+        "age" : 20 ,
+        "id" :1234567
+    },
+    {
+        "name" :"urooj",
+        "age":19,
+        "id" : 6789
+    }
+]
